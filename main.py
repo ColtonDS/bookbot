@@ -1,4 +1,5 @@
 from stats import get_num_words
+from stats import char_count
 
 def get_book_text(file_path):
     with open(file_path) as f:
@@ -7,7 +8,8 @@ def get_book_text(file_path):
 
 def main():
     text = get_book_text("./books/frankenstein.txt")
-    get_num_words(text)
+    num_words = get_num_words(text)
+    count_char = char_count(text)
 
 main()
 

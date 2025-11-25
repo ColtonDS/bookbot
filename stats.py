@@ -5,3 +5,12 @@ def get_num_words(text):
         word_count += 1
     count = str(word_count)
     print(f"Found {count} total words")
+
+def char_count(s):
+    count = {}
+    for char in s.lower():
+        if char not in count:
+            count[char] = 1
+        else:
+            count[char] += 1
+    print(count)
