@@ -1,3 +1,5 @@
+from stats import get_num_words
+
 def get_book_text(file_path):
     with open(file_path) as f:
         file_contents = f.read()
@@ -5,12 +7,7 @@ def get_book_text(file_path):
 
 def main():
     text = get_book_text("./books/frankenstein.txt")
-    split_text = text.split()
-    word_count = 0
-    for i in split_text:
-        word_count += 1
-    count = str(word_count)
-    print(f"Found {count} total words")
+    get_num_words(text)
 
 main()
 
